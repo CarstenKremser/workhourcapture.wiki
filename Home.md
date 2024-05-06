@@ -2,6 +2,14 @@
 
 Wilkommen zum WorkHourCapture Wiki!
 
+## Verweise
+
+WorkHourCapture-Projekt auf [GitHub](https://github.com/CarstenKremser/workhourcapture)
+
+Projektstatus auf [GitHub](https://github.com/users/CarstenKremser/projects/1)
+
+
+
 ## Motivation:
 
 WorkHourCapture ist das CapstoneProjekt für das neuefische Fullstack Java Development BootCamp.
