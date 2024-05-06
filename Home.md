@@ -8,8 +8,6 @@ WorkHourCapture-Projekt auf [GitHub](https://github.com/CarstenKremser/workhourc
 
 Projektstatus auf [GitHub](https://github.com/users/CarstenKremser/projects/1)
 
-
-
 ## Motivation:
 
 WorkHourCapture ist das CapstoneProjekt für das neuefische Fullstack Java Development BootCamp.
@@ -24,7 +22,15 @@ Die Idee zu diesem Projekt ist aus der Erfassung meiner Arbeitszeiten zur eigene
 WorkHourCapture soll dazu dienen, Arbeitszeiten zu erfassen und für sich selbst auszuwerten. Dies soll möglichst effizient gestaltet sein, so dass die Erfassung der Zeit einfach und schell erfolgen kann.
 Es sollen immer die Statusänderungen erfasst und in einer Datenbank gespeichert werden. Diese Statusänderungen werden durch eine Auswertungskomponente ausgelesen und ausgegeben. Dazu sollte der Auswertungszeitraum angegeben werden können.
 
-Da alle Statusänderungen erfasst werden, sollte auch immer nachvollziehbar sein, wer wann was eingetragen hat. Falsche Buchungen sollten nicht einfach gelöscht oder geändert werden, sondern es sollte eine Korrekturbuchung erfolgen, die die originale Buchung invalidiert. Die Auswertung muss auch mit versehentlich nicht getätigten Buchungen umgehen können (z.B. durch das einfügen von Dummy-Buchungen o.ä.).
+_Erfassungsseite_
+
+![ScribbleStartseite](https://github.com/CarstenKremser/workhourcapture/assets/162295056/ef003d00-fd30-445f-aa46-99e7af08889d)
+
+Da alle Statusänderungen erfasst werden, sollte auch immer nachvollziehbar sein, wer wann was eingetragen hat. Falsche Buchungen sollten nicht einfach gelöscht oder geändert werden, sondern es sollte eine Korrekturbuchung erfolgen, die die originale Buchung invalidiert. Die Auswertung muss auch mit versehentlich nicht getätigten Buchungen umgehen können (z.B. durch das Einfügen von Dummy-Buchungen o.ä.).
+
+_Auswertungsseite_
+
+![ScribbleAuswertung](https://github.com/CarstenKremser/workhourcapture/assets/162295056/cb221d51-e27e-496e-9bc3-d28e0f996415)
 
 Die Zeiterfassung sollte von mehreren Benutzern genutzt werden, d.h. es ist eine Nutzerverwaltung notwendig.
 
